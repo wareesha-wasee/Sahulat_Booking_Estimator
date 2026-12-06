@@ -1,0 +1,4 @@
+4
+booking_id,customer_name,service_id,service_name,min_price_pkr,max_price_pkr,estimated_avg_pkr,late_cancel_fee_pkr,status
+1,sara,S013,Internet Bill,2500,6000,4250,850,Cancelled
+2,Ahmed,S002,Electrician,800,3000,1900,380,Confirmed
