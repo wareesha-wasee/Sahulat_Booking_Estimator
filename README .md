@@ -7,5 +7,4 @@ A command-line cost estimator built for the Sahulat super app (FemHack 2026 - AI
 2. Run in terminal: `python sahulat_estimator.py`
 3. Choose options `1` to `4` from the menu.
 
-## AI Tool Declaration
-AI assistant (Gemini) was used to help structure the Python functions, CSV file handling, and documentation. All code has been executed, tested, and understood by the author.
+Choose from the interactive menu (1 New Booking, 2 View Bookings, 3 Cancel Booking, 4 Exit).Test Cases & ValidationTest CaseInput ProvidedExpected OutputActual OutputStatusNormal CaseName: sara, ID: S013Calculates avg cost (Rs. 4,250) & 20% fee (Rs. 850), saves to CSVSaved accurately in bookings_output.csvPassInvalid InputService ID: 5013Rejects unknown ID safely without crashing"Error: Invalid Service ID..." shownPassEdge CaseEmpty Name ("")Blocks blank customer booking"Error: Customer name cannot be empty."PassFiles Includedsahulat_estimator.py — Main Python applicationservices.csv — Official service rates datasetbookings_output.csv — Generated booking records and cancellation feesflowchart — Program execution flowchartSahulat_Presentation — Project presentation slidesAI Tool DeclarationGemini AI was used to assist with Python code structuring, flowchart generation, and documentation; all code was executed, tested, and verified by the author.
